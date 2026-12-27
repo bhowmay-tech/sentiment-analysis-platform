@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { analyzeText } from '../src/engine.mjs';
+test('handles positive sentiment', () => { const r = analyzeText('I love this awesome and smooth product.'); assert.equal(r.label, 'Positive'); assert.ok(r.polarity > 0.3); });
+test('inverts negation cleanly', () => { const r = analyzeText('It is not bad.'); assert.ok(r.polarity > 0); });

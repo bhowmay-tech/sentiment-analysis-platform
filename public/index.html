@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Advanced Sentiment Analysis Platform — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 04 · NLP</div>
+        <h1>Advanced Sentiment Analysis Platform</h1>
+        <p class="subtitle">Negation-aware polarity scoring, emotion channels, and sentence-level heatmap.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid">
+          <section class="card">
+            <h2>Text Input</h2>
+            <textarea id="txt">The interface is remarkably smooth and reliable. I love how clean the experience feels. However, setup was not bad at all once I found the clear guide. Early builds felt slow and frustrating, though.</textarea>
+            <div class="row"><button id="btn">Analyze Sentiment</button></div>
+            <div id="err" class="err"></div>
+          </section>
+          <section class="card">
+            <h2>Polarity & Emotions</h2>
+            <div class="grid-3" style="margin-bottom:12px">
+              <div class="kpi"><div class="val" id="lbl">—</div><div class="lbl">Verdict</div></div>
+              <div class="kpi"><div class="val" id="pol">—</div><div class="lbl">Polarity</div></div>
+              <div class="kpi"><div class="val" id="sub">—</div><div class="lbl">Subjectivity</div></div>
+            </div>
+            <div id="emos"></div>
+          </section>
+        </div>
+        <section class="card" style="margin-top:18px"><h2>Sentence Heatmap</h2><div id="sents"></div></section>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · sentiment-analysis-platform</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

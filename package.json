@@ -1,0 +1,17 @@
+{
+  "name": "sentiment-analysis-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Polarity, subjectivity, negation-aware lexicon scoring, emotion breakdown, and sentence heatmaps.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/sentiment-analysis-platform.git"
+  }
+}
